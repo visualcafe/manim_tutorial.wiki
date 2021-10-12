@@ -1,1 +1,3 @@
-Welcome to the manim_tutorial wiki!
+마님 위키 대문
+
+추후 수정 예정
